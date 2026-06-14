@@ -1,0 +1,23 @@
+{
+  "skill_name": "lay-of-the-land",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I've got a Python repo at ~/code/orders-service with a bunch of FastAPI endpoints and some celery tasks. Can you give me a single Excel that lays out all the endpoints and tasks — what each does, which DB tables it touches, and which ones look stale? I want to see it all in one place before we start the refactor.",
+      "expected_output": "A multi-sheet .xlsx with an inventory (one row per endpoint/task) plus glossary/concepts, status colour-coded, claims grounded in the actual code, saved to a sensible path and reported back.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Take stock of this project and put the whole lay of the land into one spreadsheet — an inventory sheet, a short glossary of the main concepts, and then your recommendations on what to keep, merge, or kill. Don't make me read ten markdown files.",
+      "expected_output": "A workbook with concepts, inventory, AND a recommendations layer (recommendations sheet first, plus a keep/merge/retire table); recommendations honor any stated project constraints; everything verified against the repo.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "We have ~30 Airflow DAGs and nobody knows which are still used. Build me one workbook that inventories every DAG: owner, schedule, what it produces, last meaningful change, and whether it's a candidate to retire.",
+      "expected_output": "A single .xlsx inventory keyed on DAGs with the requested columns, a retire-candidate column colour-coded, units extracted via fan-out and verified, no fabricated 'last changed' values.",
+      "files": []
+    }
+  ]
+}
